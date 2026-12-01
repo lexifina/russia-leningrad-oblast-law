@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T06:16:11Z",
+ "generated": "2026-12-01T06:31:50Z",
  "latest": {
   "pravo-leningrad-oblast|russia/leningrad-oblast/acts": {
    "attempt": 1,
@@ -12,43 +12,79 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1792,
+    "checked": 1802,
     "current": 1792,
     "gone": 0,
     "held": 1792,
     "newest_in_repo": "2026-11-26",
-    "pending": 0,
+    "pending": 10,
     "repo": 1792,
-    "source_in_scope": 1792
+    "source_in_scope": 1802
    },
-   "check_id": "ru-pravo-leningrad-oblast-20261130T053618Z",
-   "commits": null,
+   "check_id": "ru-pravo-leningrad-oblast-20261201T054410Z",
+   "commits": {
+    "count": 2,
+    "from": "2fe3fc21e7ea88d6fbe091f80208884da4fd42d1",
+    "to": "6e3b7e7346b97b7eb83d5ae6c7e4404dc5a5b144"
+   },
    "corpus": "russia/leningrad-oblast/acts",
    "error": null,
-   "finished": "2026-11-30T05:37:42Z",
+   "finished": "2026-12-01T05:46:01Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region47: 1792 law-type documents listed (every page read); 1792 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region47: 1802 law-type documents listed (every page read); 1792 held here; 10 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "4700202611300003",
+     "4700202611300004",
+     "4700202611300005",
+     "4700202611300006",
+     "4700202611300007",
+     "4700202611300008",
+     "4700202611300009",
+     "4700202611300010",
+     "4700202611300011",
+     "4700202611300012"
+    ],
     "changed": [],
     "removed": []
    },
-   "requests": 12,
+   "requests": 13,
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "4700202611300003",
+     "4700202611300004",
+     "4700202611300005",
+     "4700202611300006",
+     "4700202611300007",
+     "4700202611300008",
+     "4700202611300009",
+     "4700202611300010",
+     "4700202611300011",
+     "4700202611300012"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1792 law-type documents in block region47; newest published 2026-11-26",
+   "snapshot": "1802 law-type documents in block region47; newest published 2026-11-30",
    "source": "pravo-leningrad-oblast",
-   "started": "2026-11-30T05:36:18Z",
+   "started": "2026-12-01T05:44:10Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261201-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +93,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 13,
-    "versions_checked": 394,
+    "versions_checked": 395,
     "versions_differ": 0
    }
   }
