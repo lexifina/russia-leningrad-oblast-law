@@ -1,6 +1,6 @@
 # Leningrad Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 22 versions, from 2026-02-12 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region47>
+Законы 2026 · 23 versions, from 2026-02-12 (latest in force: 2026-12-01) · <http://publication.pravo.gov.ru/documents/block/region47>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -55,7 +55,13 @@
 | Закон № 142-оз | [142-oz.md](142-oz.md) | 1 | 2026-11-30 |
 | Закон № 143-оз | [143-oz.md](143-oz.md) | 1 | 2026-11-30 |
 | Закон № 144-оз | [144-oz.md](144-oz.md) | 1 | 2026-11-30 |
+| Закон № 145-оз | [145-oz.md](145-oz.md) | 1 | 2026-12-01 |
+| Закон № 146-оз | [146-oz.md](146-oz.md) | 1 | 2026-12-01 |
+| Закон № 147-оз | [147-oz.md](147-oz.md) | 1 | 2026-12-01 |
+| Закон № 148-оз | [148-oz.md](148-oz.md) | 1 | 2026-12-01 |
+| Закон № 149-оз | [149-oz.md](149-oz.md) | 1 | 2026-12-01 |
 | Закон № 15-оз | [15-oz.md](15-oz.md) | 1 | 2026-02-27 |
+| Закон № 150-оз | [150-oz.md](150-oz.md) | 1 | 2026-12-01 |
 | Закон № 16-оз | [16-oz.md](16-oz.md) | 1 | 2026-02-27 |
 | Закон № 17-оз | [17-oz.md](17-oz.md) | 1 | 2026-02-27 |
 | Закон № 18-оз | [18-oz.md](18-oz.md) | 1 | 2026-03-13 |
