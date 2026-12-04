@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:15:27Z",
+ "generated": "2026-12-04T06:15:49Z",
  "latest": {
   "pravo-leningrad-oblast|russia/leningrad-oblast/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1808,
     "source_in_scope": 1808
    },
-   "check_id": "ru-pravo-leningrad-oblast-20261203T053747Z",
+   "check_id": "ru-pravo-leningrad-oblast-20261204T053713Z",
    "commits": null,
    "corpus": "russia/leningrad-oblast/acts",
    "error": null,
-   "finished": "2026-12-03T05:38:38Z",
+   "finished": "2026-12-04T05:38:28Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region47: 1808 law-type documents listed (every page read); 1808 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1808 law-type documents in block region47; newest published 2026-12-01",
    "source": "pravo-leningrad-oblast",
-   "started": "2026-12-03T05:37:47Z",
+   "started": "2026-12-04T05:37:13Z",
    "unexplained": 0,
    "update": {
     "parts": []
