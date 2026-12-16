@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Leningrad Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-15 15:05 UTC, Leningrad Oblast: Official Internet Portal of Legal Information (region47): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-16 15:05 UTC, Leningrad Oblast: Official Internet Portal of Legal Information (region47): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-16 15:05](checks/2026-12.md#ru-pravo-leningrad-oblast-20261216t150500z) | pravo-leningrad-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 14:05](checks/2026-12.md#ru-pravo-leningrad-oblast-20261216t140508z) | pravo-leningrad-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 13:05](checks/2026-12.md#ru-pravo-leningrad-oblast-20261216t130502z) | pravo-leningrad-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 12:05](checks/2026-12.md#ru-pravo-leningrad-oblast-20261216t120500z) | pravo-leningrad-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 11:05](checks/2026-12.md#ru-pravo-leningrad-oblast-20261216t110501z) | pravo-leningrad-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 10:04](checks/2026-12.md#ru-pravo-leningrad-oblast-20261216t100459z) | pravo-leningrad-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 09:05](checks/2026-12.md#ru-pravo-leningrad-oblast-20261216t090501z) | pravo-leningrad-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 08:05](checks/2026-12.md#ru-pravo-leningrad-oblast-20261216t080502z) | pravo-leningrad-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 05:10](checks/2026-12.md#ru-pravo-leningrad-oblast-20261216t051051z) | pravo-leningrad-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-15 15:05](checks/2026-12.md#ru-pravo-leningrad-oblast-20261215t150507z) | pravo-leningrad-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-15 14:05](checks/2026-12.md#ru-pravo-leningrad-oblast-20261215t140512z) | pravo-leningrad-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-15 13:05](checks/2026-12.md#ru-pravo-leningrad-oblast-20261215t130507z) | pravo-leningrad-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
