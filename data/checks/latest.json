@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-21T15:09:25Z",
+ "generated": "2026-12-22T15:09:53Z",
  "latest": {
   "pravo-leningrad-oblast|russia/leningrad-oblast/acts": {
    "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-leningrad-oblast-20261221T150511Z",
+   "check_id": "ru-pravo-leningrad-oblast-20261222T150526Z",
    "commits": null,
    "corpus": "russia/leningrad-oblast/acts",
    "error": "RuntimeError: russia-leningrad-oblast-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-21T15:05:13Z",
+   "finished": "2026-12-22T15:05:28Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-leningrad-oblast",
-   "started": "2026-12-21T15:05:11Z",
+   "started": "2026-12-22T15:05:26Z",
    "unexplained": 0,
    "verify": null
   }
